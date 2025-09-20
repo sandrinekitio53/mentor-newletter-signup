@@ -1,0 +1,133 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: hsl(234, 29%, 20%);
+}
+.container,#thanks{
+        display: flex;
+    align-items: center;
+    background: white;
+    justify-content: center;
+    border: 2px solid black;
+    border-radius: 18px;
+    padding: 20px;
+}
+.container-text{
+    padding: 40px;
+    color:  hsl(235, 18%, 26%);
+}
+.container-text h1, #thanks h1{
+    font-size: 44px;
+    font-weight: bolder;
+    text-transform: capitalize;
+    color: hsl(234, 29%, 20%);
+}
+.container-text p , #thanks span{
+    font-size: 20px;
+    font-weight: bold;
+}
+input{
+    width: 100%;
+    padding: 10px;
+    height: 28px;
+    border: none;
+    box-shadow: 2px 2px 5px #ccc;
+    border-radius: 6px;
+    margin: 10px auto;
+    font-size: 20px;
+    cursor: pointer;
+}
+input:focus{
+    outline-color:hsl(232, 18%, 74%);
+}
+.inpcontainer label{
+    font-weight: bolder;
+    color:hsl(234, 29%, 20%) ;
+    font-size: 20px;
+}
+#subscribe,#thanks #dismiss{
+    width: 100%;
+    height: 54px;
+    border-radius: 6px;
+    background: hsl(234, 29%, 20%);
+    color: white;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    display: flex;
+    font-size: 20px;
+    margin-top: 15px;
+    padding: 20px;
+    border: none;
+    margin-left: -5px;
+    cursor: pointer;
+}
+#subscribe:focus{
+    background: linear-gradient( 75deg ,hsl(4, 100%, 67%) ,hsl(19, 100%, 67%));
+
+}
+.choice{
+    display: flex;
+    align-items: center;
+    margin: -20px 0px;
+    gap: 10px;
+}
+.imgsrc{
+    flex: 1;
+}
+form{
+  margin-top: 40px;
+ align-items: start;
+ justify-content: start;
+ display: flex;
+ flex-direction: column;
+}
+.inpcontainer{
+    position: relative;
+}
+#Eerror{
+    color: hsl(4, 100%, 67%);
+    position: absolute;
+    top: -25%;
+    text-align: end;
+    left: 55%;    
+}
+#thanks{
+    display: none;
+    align-items: start;
+    justify-content: start;
+    flex-direction: column;
+    width: 300px;
+    padding: 40px;
+}
+#thanks p{
+    font-size: 18px;
+    color: hsl(0, 2%, 24%);
+}
+
+@media(max-width:375px){
+    .container{
+        flex-direction: column-reverse;
+        padding: 10px;
+        align-items: center;
+        justify-content: center;
+    }
+    .container-text{
+        padding: 10px;
+        font-size: 50%;
+    }
+    input{
+        width: 90%;
+        margin-top: 10px;
+    }
+    .choice{
+        gap: 20px;
+    }
+    #Eerror{
+        left: 45%; 
+    }
+}
